@@ -1,0 +1,13 @@
+/ Selecionando os elementos do HTML
+        const botao = document.getElementById('btnGerar');
+        const campoMensagem = document.getElementById('mensagem');
+
+        // Função que escolhe uma frase aleatória
+        botao.addEventListener('click', function() {
+            const indiceAleatorio = Math.floor(Math.random() * frases.length);
+            campoMensagem.innerText = frases[indiceAleatorio];
+        });
+    </script>
+
+</body>
+</html>
